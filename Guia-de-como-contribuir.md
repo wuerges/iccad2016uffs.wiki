@@ -28,11 +28,11 @@ Basta clicar no botãozinho "New Pull Request" dentro do seu repositório que el
 
 Para cadastrar o rastrear repositório do professor na sua copia local:
 ```
-git add remote upstream https://github.com/wuerges/iccad2016uffs.git
+git remote add upstream https://github.com/wuerges/iccad2016uffs.git
 ```
 
 Para buscar as mudanças de todos os repositórios remotos cadastrados:
 ```
-git pull --all
+git pull upstream master
 ```
 
